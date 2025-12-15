@@ -1,4 +1,4 @@
-import { elHands,elUser,elRobot, elRefershGame, elGameZone,elResultZone} from "./html-el.js";
+import { elHands,elUser,elRobot, elRefershGame, elGameZone,elResultZone} from "../html-el.js";
 
 //   robot choose 
 function robotchoose() {
@@ -22,7 +22,7 @@ function swapZone (boolean) {
  let score=0;
  function findWinner (user, robot) {
     if (user === robot) {
-        return 'TIE';
+        return 'DROW';
     }else if (user === 'paper' && robot === 'scissors') {
         score=score+1/2;
         return 'ROBOT';
